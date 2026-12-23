@@ -1,0 +1,24 @@
+{
+  "name": "@phone-arena/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/server.js",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@phone-arena/commentator": "*",
+    "@phone-arena/contract": "*",
+    "@phone-arena/engine": "*",
+    "@phone-arena/input": "*",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.0",
+    "selfsigned": "^5.5.0"
+  }
+}
